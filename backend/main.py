@@ -11,7 +11,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-@app.get("/runsd")
+@app.get("/runs")
 def get_runs():
     with open("runs.json", "r") as f:
         return json.load(f)
