@@ -4,7 +4,7 @@ import json
 
 app = FastAPI()
 
-app.add_middleware(
+app.\(
     CORSMiddleware,
     allow_origins=["*"],
     allow_methods=["*"],
