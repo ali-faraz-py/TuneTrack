@@ -309,7 +309,7 @@ export default function Home() {
   );
 }
 
-function Stat({ a, value }) {
+function Stat({ label, value }) {
   return (
     <div>
       <div className="text-[11px] uppercase tracking-wide text-[var(--text-dim)]">
