@@ -20,7 +20,29 @@ result I got out of the whole experiment.
 
 ## Why I built it
 
-Most po
+Most portfolio projects show a model doing something. This one shows the
+process of training a model, including the part that went wrong, and how I
+figured out why. That felt more honest, and closer to what fine-tuning
+actually looks like day to day: trying a setting, checking the numbers, and
+adjusting.
+
+## How it works
+
+1. **Training** happens in a Colab notebook (based on Unsloth's official
+   Llama 3.2 example), using a small Q&A dataset I generated from one of my
+   own projects.
+2. **MLflow** logs each run's settings (LoRA rank, training steps, base
+   model) and results (final loss, training time, peak GPU memory).
+3. A small **FastAPI backend** serves that run history as JSON.
+4. A **Next.js frontend** displays it, styled to look like a lab notebook
+   rather than a typical dashboard. It includes:
+   - a line chart plotting loss across every run, so a trend is visible even
+     as more runs get added
+   - a 5 / 10 / all dropdown so the run list stays short and readable no
+     matter how many experiments pile up
+   - light/dark mode
+   - a short, expandable note attached to each run explaining what I was
+     testing and what actually happened
 
 ## Tech stack
 
