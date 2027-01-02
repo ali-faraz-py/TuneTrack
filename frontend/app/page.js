@@ -309,4 +309,15 @@ export default function Home() {
   );
 }
 
-function Stat({ label, v
+function Stat({ label, value }) {
+  return (
+    <div>
+      <div className="text-[11px] uppercase tracking-wide text-[var(--text-dim)]">
+        {label}
+      </div>
+      <div className="font-[family-name:var(--font-mono)] text-[var(--text)]">
+        {value}
+      </div>
+    </div>
+  );
+}
