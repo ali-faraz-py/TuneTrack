@@ -43,3 +43,12 @@ export default function ScatterPlot3D({ runs }) {
         scene: {
           xaxis: { title: "LoRA rank", color: "#928d80", gridcolor: "#928d80", zerolinecolor: "#928d80" },
           yaxis: { title: "steps", color: "#928d80", gridcolor: "#928d80", zerolinecolor: "#928d80" },
+          zaxis: { title: "avg loss", color: "#928d80", gridcolor: "#928d80", zerolinecolor: "#928d80" },
+        },
+        font: { color: "#928d80", size: 11 },
+      }}
+      config={{ displayModeBar: false, responsive: true }}
+      style={{ width: "100%", height: "100%" }}
+    />
+  );
+}
